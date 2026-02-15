@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ওঁ নমঃ শিবায়</title>
+    <style>
+      body {
+      margin: 0;
+      padding: 0;
+    }
+
+      #map {
+        height: 680px;
+        width: 100%;
+      
+        .gm-ui-hover-effect {
+          display: none !important;
+        }
+      }
+      @media (max-width: 900px) {
+      #map {
+        height: 100vh;
+      }
+    }
+    </style>
+  </head>
+  <body>
+    <div id="map"></div>
+    <script src="map.js"></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyA6myHzS10YXdcazAFalmXvDkrYCp5cLc8&libraries=maps,marker&v=weekly&callback=initMap" async defer></script>
+  </body>
+</html>
+
+
